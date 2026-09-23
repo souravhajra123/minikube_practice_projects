@@ -10,7 +10,7 @@ spec:
 
   rules:
 
-    - host: demo.local
+    - host: k8s.local
 
       http:
 
